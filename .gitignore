@@ -226,3 +226,4 @@ __marimo__/
 data/raw/
 *.xlsm
 data/processed/*.parquet
+.DS_Store

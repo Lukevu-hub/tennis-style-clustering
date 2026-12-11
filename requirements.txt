@@ -5,4 +5,4 @@ matplotlib
 plotly 
 jupyter 
 openpyxl
-pyarrow
+pyarrow==26.0.1
