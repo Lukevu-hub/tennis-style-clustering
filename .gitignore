@@ -225,3 +225,4 @@ __marimo__/
 # Raw data (large, downloaded from source)
 data/raw/
 *.xlsm
+data/processed/*.parquet
